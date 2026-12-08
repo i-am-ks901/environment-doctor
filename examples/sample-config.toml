@@ -1,0 +1,12 @@
+
+[general]
+min_python_version = "3.11"
+min_disk_gb = 2
+
+[tools]
+required = ["git"]
+optional = ["node", "npm", "docker", "code"]
+
+[report]
+formats = "both"
+output_dir = "reports"

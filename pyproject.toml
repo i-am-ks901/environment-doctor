@@ -1,0 +1,60 @@
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "environment-doctor"
+version = "1.0.0"
+description = "A cross-platform developer environment diagnostics CLI tool"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [
+    { name = "Krishnendra Singh Sengar" }
+]
+keywords = [
+    "python",
+    "cli",
+    "diagnostics",
+    "developer-tools",
+    "system-monitoring"
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Topic :: Software Development :: Quality Assurance"
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-cov",
+    "build"
+]
+
+[project.scripts]
+envdoctor = "envdoctor.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
+
+[tool.coverage.run]
+source = ["envdoctor"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_empty = true

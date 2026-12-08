@@ -1,0 +1,49 @@
+=================================================================
+ Environment Doctor v1.0.0
+=================================================================
+Generated: 2026-12-08 15:37:08 India Standard Time
+Overall Status: WARNING
+
+SUMMARY
+-----------------------------------------------------------------
+Total checks: 8
+Passed:       7
+Warnings:     1
+Failed:       0
+
+DIAGNOSTIC RESULTS
+-----------------------------------------------------------------
+[PASS] Python Version
+  Value:   3.14.7
+  Message: Python 3.14.7 meets the minimum requirement.
+
+[PASS] Disk Space
+  Value:   43.44 GB free
+  Message: Available disk space meets the requirement.
+
+[PASS] Environment Variables
+  Value:   35 PATH entries
+  Message: PATH environment variable is configured.
+
+[PASS] Tool: git
+  Value:   C:\Program Files\Git\cmd\git.EXE
+  Message: git is installed and available.
+
+[PASS] Tool: node
+  Value:   C:\Program Files\nodejs\node.EXE
+  Message: node is installed and available.
+
+[PASS] Tool: npm
+  Value:   C:\Program Files\nodejs\npm.CMD
+  Message: npm is installed and available.
+
+[WARNING] Tool: docker
+  Value:   Not found
+  Message: docker was not found on PATH.
+  Advice:  Install docker and ensure it is available on PATH.
+
+[PASS] Tool: code
+  Value:   C:\Users\singh\AppData\Local\Programs\Microsoft VS Code\bin\code.CMD
+  Message: code is installed and available.
+
+=================================================================

@@ -1,0 +1,78 @@
+{
+    "application": "Environment Doctor",
+    "version": "1.0.0",
+    "generated_at": "2026-12-08T10:09:41.244131+00:00",
+    "overall_status": "warning",
+    "summary": {
+        "total": 8,
+        "passed": 7,
+        "warnings": 1,
+        "failed": 0
+    },
+    "checks": [
+        {
+            "name": "Python Version",
+            "status": "pass",
+            "value": "3.14.7",
+            "message": "Python 3.14.7 meets the minimum requirement.",
+            "category": "environment",
+            "recommendation": null
+        },
+        {
+            "name": "Disk Space",
+            "status": "pass",
+            "value": "43.44 GB free",
+            "message": "Available disk space meets the requirement.",
+            "category": "system",
+            "recommendation": null
+        },
+        {
+            "name": "Environment Variables",
+            "status": "pass",
+            "value": "35 PATH entries",
+            "message": "PATH environment variable is configured.",
+            "category": "environment",
+            "recommendation": null
+        },
+        {
+            "name": "Tool: git",
+            "status": "pass",
+            "value": "C:\\Program Files\\Git\\cmd\\git.EXE",
+            "message": "git is installed and available.",
+            "category": "tools",
+            "recommendation": null
+        },
+        {
+            "name": "Tool: node",
+            "status": "pass",
+            "value": "C:\\Program Files\\nodejs\\node.EXE",
+            "message": "node is installed and available.",
+            "category": "tools",
+            "recommendation": null
+        },
+        {
+            "name": "Tool: npm",
+            "status": "pass",
+            "value": "C:\\Program Files\\nodejs\\npm.CMD",
+            "message": "npm is installed and available.",
+            "category": "tools",
+            "recommendation": null
+        },
+        {
+            "name": "Tool: docker",
+            "status": "warning",
+            "value": "Not found",
+            "message": "docker was not found on PATH.",
+            "category": "tools",
+            "recommendation": "Install docker and ensure it is available on PATH."
+        },
+        {
+            "name": "Tool: code",
+            "status": "pass",
+            "value": "C:\\Users\\singh\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\code.CMD",
+            "message": "code is installed and available.",
+            "category": "tools",
+            "recommendation": null
+        }
+    ]
+}
